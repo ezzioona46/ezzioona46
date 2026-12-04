@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @ezzioona46
+- 👋 Hi, I’m Nadya working as HR at @Escape
 - 👀 I’m interested in games, food, and books
 - 🌱 I’m currently learning to understand codes and algorithms.
 - ⚡ Fun fact: I have 8 toes
